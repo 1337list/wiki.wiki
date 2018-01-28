@@ -1,13 +1,10 @@
-~~NOTOC~~
-\\
-
-====== 1337list ====== 
+1337list
 
 1337list is a community project mainly focused on improving the quality of content delivered to us via Twitters algorithms. We try to do this by making use of existing resources within the realms of artificial intelligence, information technology and social theory and applying them to a corpus of publicly available Twitter data. The domain of the content we are working with is restricted to information security, but the tools and technologies brought forth from this project are expected to be applicable to other domains too.
 
 \\
 
-<a name="background"></a>==== Background ====
+# Background
 
 ----
 
@@ -19,7 +16,7 @@ Duis porta condimentum massa, a eleifend ipsum tincidunt at. Morbi consequat feu
 
 Nunc finibus, massa sit amet placerat maximus, quam nulla varius velit, eget dictum ex magna sit amet ligula. Ut pharetra orci tortor, nec suscipit nibh maximus sit amet. Morbi pellentesque semper ante, non aliquam neque tristique ac. Praesent dapibus lectus in nisl hendrerit, ac lobortis massa dictum. Mauris iaculis quis libero id viverra. Nulla ac feugiat est. Vivamus leo erat, ullamcorper vitae eros a, feugiat placerat erat. Etiam sodales, urna ac pulvinar posuere, nunc sapien sollicitudin arcu, eget gravida nibh magna a lectus. Fusce interdum molestie justo.
 
-<a name="system_architecture"></a>==== System architecture ====
+# System architecture
 
 ----
 
