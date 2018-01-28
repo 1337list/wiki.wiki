@@ -1,3 +1,3 @@
 # Contents
-1. Background
-2. System architecture
+1. [Background](#background)
+2. [System architecture](#system-architecture)
